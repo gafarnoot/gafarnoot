@@ -2,7 +2,7 @@
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎  ‎  ‎ ‎
 
 
-‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎![image](https://files.catbox.moe/emsyvr.png) ‎ ‎ ‎ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[strawpg.](https://gafarnoot.straw.page/) ‎‎ ‎ ‎ ‎ ‎  ‎‎‎‎‎‎[新book.](https://gafarnoot.atabook.org/) ‎ ‎ ‎ ‎ ‎ ‎‎‎‎‎‎[all my socials.](https://linktr.ee/gafarnoot)
+‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ‎‎![image](https://files.catbox.moe/emsyvr.png) ‎ ‎ ‎ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[strawpg.](https://gafarnoot.straw.page/) ‎‎ ‎ ‎ ‎ ‎  ‎‎‎‎‎‎[新book.](https://gafarnoot.atabook.org/) ‎ ‎ ‎ ‎ ‎ ‎‎‎‎‎‎[all my socials.](https://linktr.ee/gafarnoot)
  
 
 
